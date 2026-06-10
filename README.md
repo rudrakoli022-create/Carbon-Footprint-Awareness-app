@@ -1,2 +1,3 @@
 # Carbon-Footprint-Awareness-app
-AI-powered Carbon Footprint Awareness app that helps users track emissions, get eco scores, and receive personalized sustainability tips.
+
+CarbonIQ AI is an interactive Carbon Footprint Awareness application that analyzes transportation, energy usage, food habits, and lifestyle choices to calculate CO₂ emissions, generate eco scores, and provide AI-powered recommendations for sustainable living.
